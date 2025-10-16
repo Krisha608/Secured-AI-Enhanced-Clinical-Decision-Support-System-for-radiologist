@@ -1,0 +1,14 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydicom==2.4.4
+pillow==10.4.0
+requests==2.32.3
+# Only needed if your RRG script relies on these (installed in rrg_model env otherwise)
+transformers==4.41.1
+torch>=2.1
+grad-cam==1.5.0
+# CheXbert & data handling
+pandas==2.2.3
+scikit-learn==1.5.2
+numpy>=1.26
+statsmodels==0.14.4

@@ -1,0 +1,24 @@
+# version: "3.8"
+
+services:
+  orthanc:
+    image: jodogne/orthanc-plugins
+    container_name: orthanc
+    ports:
+      - "8042:8042"         # Web UI
+      - "4242:4242"         # DICOM
+    environment:
+      ORTHANC__REMOTEACCESSALLOW: "true"
+    restart: always
+
+  backend:
+    build:
+      context: ./backend
+    container_name: fastapi-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend/pretrained_model.h5:/app/pretrained_model.h5
+    depends_on:
+      - orthanc
+    restart: always

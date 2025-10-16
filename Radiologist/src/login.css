@@ -1,0 +1,230 @@
+/* body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: 16px;
+  padding: 40px 30px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: black;
+}
+
+.login-card h2 {
+  text-align: center;
+  margin-bottom: 24px;
+  font-size: 28px;
+  font-weight: 600;
+  color: black;
+  width: 100%;
+}
+
+.login-card select,
+.login-card input,
+.login-card button {
+  background: rgba(255, 255, 255, 0.25);
+  border: none;
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+  color: black;
+  font-size: 16px;
+  outline: none;
+  width: 100%;
+  display: block;
+  box-sizing: border-box;
+}
+
+.login-card input::placeholder {
+  color: #444;
+}
+
+.login-card button {
+  background-color: #2c3e50;
+  color: white;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.login-card button:hover {
+  background-color: #1a242f;
+}
+
+.login-card p {
+  color: red;
+  margin-top: 10px;
+  text-align: center;
+  font-size: 14px;
+} */
+
+
+/* 🌈 Base page styling */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 💠 Login card styling */
+.login-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: 16px;
+  padding: 40px 30px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: black;
+}
+
+.login-card h2 {
+  text-align: center;
+  margin-bottom: 24px;
+  font-size: 28px;
+  font-weight: 600;
+  color: black;
+  width: 100%;
+}
+
+/* 🧩 Inputs, selects, and buttons */
+.login-card select,
+.login-card input,
+.login-card button {
+  background: rgba(255, 255, 255, 0.25);
+  border: none;
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+  color: black;
+  font-size: 16px;
+  outline: none;
+  width: 100%;
+  display: block;
+  box-sizing: border-box;
+}
+
+.login-card input::placeholder {
+  color: #444;
+}
+
+/* 🔘 Buttons */
+.login-card button {
+  background-color: #2c3e50;
+  color: white;
+  font-weight: 600;
+  transition: background 0.3s ease;
+  cursor: pointer;
+}
+
+.login-card button:hover {
+  background-color: #1a242f;
+}
+
+/* ⚠️ Error message (inline) */
+.login-card p {
+  color: red;
+  margin-top: 10px;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* 🔔 Toast Notification */
+.toast {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  min-width: 250px;
+  padding: 14px 20px;
+  border-radius: 8px;
+  color: white;
+  font-size: 14px;
+  animation: fadeInOut 5s ease-in-out;
+  z-index: 9999;
+}
+
+.toast.error {
+  background-color: #e74c3c; /* red background for errors */
+  color: white;
+}
+
+.toast.success {
+  background-color: #5cb85c; /* green background for success */
+  color: white;
+}
+
+@keyframes fadeInOut {
+  0% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  10% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+}
+
+/* 🔐 Password strength indicator */
+.password-strength {
+  margin-top: 6px;
+  font-size: 12px;
+  padding: 4px 6px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.password-strength.strong {
+  background-color: #e6f4ea;
+  color: #2e7d32;
+}
+
+.password-strength.medium {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.password-strength.weak {
+  background-color: #fdecea;
+  color: #b71c1c;
+}
+
+/* 🔗 Forgot password link */
+.forgot-link {
+  color: #2c3e50;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
