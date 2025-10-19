@@ -273,7 +273,7 @@ app.post("/auth/login", (req, res) => {
   }
 
   // 4) block unverified accounts (your existing rule)
-  if (user.emailVerified !== true) {
+  if (user.role !== "admin" && user.emailVerified !== true) {
     logEvent("login_blocked_unverified", username);
     return res.status(403).json({
       message: "Email not verified. Please check your inbox or ask admin to resend."
