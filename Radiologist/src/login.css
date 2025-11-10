@@ -156,24 +156,24 @@ body {
   position: fixed;
   top: 20px;
   right: 20px;
-  min-width: 250px;
-  padding: 14px 20px;
-  border-radius: 8px;
-  color: white;
+  max-width: 320px;  
+  max-height: fit-content;     /* keep it small */
+  width: max-content;     /* only as wide as the message */
+  padding: 12px 16px;
+  border-radius: 10px;
+  color: #fff;
+  line-height: 1.35;
   font-size: 14px;
-  animation: fadeInOut 5s ease-in-out;
-  z-index: 9999;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+  z-index: 10000;
+  animation: fadeInOut 3.2s ease-in-out;
+  word-wrap: break-word;
+  overflow-wrap: anywhere; /* long words won’t blow it up */
 }
+.toast * { margin: 0; }
+.toast.error { background-color: #ffffff; }
+.toast.success { background-color: #5cb85c; }
 
-.toast.error {
-  background-color: #e74c3c; /* red background for errors */
-  color: white;
-}
-
-.toast.success {
-  background-color: #5cb85c; /* green background for success */
-  color: white;
-}
 
 @keyframes fadeInOut {
   0% {
