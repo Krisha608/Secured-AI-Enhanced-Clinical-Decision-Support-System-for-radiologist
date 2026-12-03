@@ -109,7 +109,7 @@ npm start
 2. Login as Radiologist or Administrator.
 
 ## Admin 2FA Setup (Using Existing Secret)
-The admin account uses a fixed 2FA secret stored in:
+The admin account uses generate your own secret in:
 authbackend/2fa-secrets.json
  
 Steps to Add It in Google Authenticator:
